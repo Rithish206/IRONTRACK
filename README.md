@@ -142,6 +142,6 @@ MIT License. See `LICENSE` for details.
 
 ## 👤 Author
 
-Built by **[Your Name]** · [GitHub](https://github.com/YOUR_USERNAME)
+Built by **[Rithish k]** · [GitHub](https://github.com/Rithish206)
 
 <div align="center">Made with ⚡ React · Powered by Claude AI</div>
